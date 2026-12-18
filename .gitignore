@@ -25,3 +25,11 @@ Project_3/submission/make_narrated_video.py
 Project_3/hidden_cases*
 Project_3/**/hidden_cases*
 Project_3/hidden/
+
+# local AI-assistant and editor files
+CLAUDE.md
+AGENTS.md
+.claude/
+.codex/
+.agents/
+.vscode/
